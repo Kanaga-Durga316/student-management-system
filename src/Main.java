@@ -32,8 +32,8 @@ public class Main {
 
     // Login method with default admin username and password
     static void login() {
-        String defaultUser = "durga";
-        String defaultPass = "DURGA316";
+        String defaultUser = "abc";
+        String defaultPass = "1234";
 
         System.out.println("=== LOGIN ===");
 
